@@ -1,0 +1,46 @@
+:root {
+  --border_size: 0px;     /* default */
+}
+
+.container {
+    background-color: rgb(227, 232, 236);
+    height: 500px;
+    width: 500px;
+    border-radius: var(--border_size);  
+    box-sizing: border-box;
+    padding: var(--border_size);
+    gap: var(--border_size);
+
+    /* Flex related properties */
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.row {
+    display: flex;
+    gap: var(--border_size);
+    flex: 1;
+}
+
+.square {
+    background-color: white;
+    flex:auto;
+    hasColored: false;
+}
+
+button {
+    margin-bottom: 10px;
+    color: rgb(105, 105, 105);
+    background-color: rgb(227, 232, 236);
+    border: 1px rgb(105, 105, 105) solid;
+    border-radius: 3px;
+}
+
+button:hover {
+    background-color: rgb(212, 216, 219);
+}
+
+button:active {
+    background-color: rgb(186, 190, 192);
+}
